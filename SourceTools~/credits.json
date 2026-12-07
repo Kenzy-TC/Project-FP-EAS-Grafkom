@@ -1,0 +1,175 @@
+[
+  {
+    "asset": "Travertine009",
+    "type": "PBR texture",
+    "source": "ambientCG",
+    "url": "https://ambientcg.com/view?id=Travertine009",
+    "license": "CC0 1.0 Universal",
+    "author": "ambientCG (Lennart Demes)"
+  },
+  {
+    "asset": "Metal048A",
+    "type": "PBR texture",
+    "source": "ambientCG",
+    "url": "https://ambientcg.com/view?id=Metal048A",
+    "license": "CC0 1.0 Universal",
+    "author": "ambientCG (Lennart Demes)"
+  },
+  {
+    "asset": "Marble016",
+    "type": "PBR texture",
+    "source": "ambientCG",
+    "url": "https://ambientcg.com/view?id=Marble016",
+    "license": "CC0 1.0 Universal",
+    "author": "ambientCG (Lennart Demes)"
+  },
+  {
+    "asset": "Ground068",
+    "type": "PBR texture",
+    "source": "ambientCG",
+    "url": "https://ambientcg.com/view?id=Ground068",
+    "license": "CC0 1.0 Universal",
+    "author": "ambientCG (Lennart Demes)"
+  },
+  {
+    "asset": "Rock051",
+    "type": "PBR texture",
+    "source": "ambientCG",
+    "url": "https://ambientcg.com/view?id=Rock051",
+    "license": "CC0 1.0 Universal",
+    "author": "ambientCG (Lennart Demes)"
+  },
+  {
+    "asset": "Moss002",
+    "type": "PBR texture",
+    "source": "ambientCG",
+    "url": "https://ambientcg.com/view?id=Moss002",
+    "license": "CC0 1.0 Universal",
+    "author": "ambientCG (Lennart Demes)"
+  },
+  {
+    "asset": "Planks023A",
+    "type": "PBR texture",
+    "source": "ambientCG",
+    "url": "https://ambientcg.com/view?id=Planks023A",
+    "license": "CC0 1.0 Universal",
+    "author": "ambientCG (Lennart Demes)"
+  },
+  {
+    "asset": "Painted Wooden Bench",
+    "id": "painted_wooden_bench",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/painted_wooden_bench",
+    "license": "CC0 1.0 Universal",
+    "author": "Kirill Sannikov"
+  },
+  {
+    "asset": "Lantern 01",
+    "id": "Lantern_01",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/Lantern_01",
+    "license": "CC0 1.0 Universal",
+    "author": "Rajil Jose Macatangay"
+  },
+  {
+    "asset": "Potted Plant 01",
+    "id": "potted_plant_01",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0 1.0 Universal",
+    "author": "Rico Cilliers"
+  },
+  {
+    "asset": "Potted Plant 02",
+    "id": "potted_plant_02",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/potted_plant_02",
+    "license": "CC0 1.0 Universal",
+    "author": "Rico Cilliers"
+  },
+  {
+    "asset": "Watering Can Metal 01",
+    "id": "watering_can_metal_01",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/watering_can_metal_01",
+    "license": "CC0 1.0 Universal",
+    "author": "Charles Nderitu"
+  },
+  {
+    "asset": "Vintage Microscope",
+    "id": "vintage_microscope",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/vintage_microscope",
+    "license": "CC0 1.0 Universal",
+    "author": "Luis José Fernández Rodríguez"
+  },
+  {
+    "asset": "Book Encyclopedia Set 01",
+    "id": "book_encyclopedia_set_01",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/book_encyclopedia_set_01",
+    "license": "CC0 1.0 Universal",
+    "author": "John Malcolm"
+  },
+  {
+    "asset": "Wooden Crate 01",
+    "id": "wooden_crate_01",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/wooden_crate_01",
+    "license": "CC0 1.0 Universal",
+    "author": "James Ray Cock"
+  },
+  {
+    "asset": "Boulder 01",
+    "id": "boulder_01",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/boulder_01",
+    "license": "CC0 1.0 Universal",
+    "author": "Rico Cilliers"
+  },
+  {
+    "asset": "Rock Moss Set 01",
+    "id": "rock_moss_set_01",
+    "type": "3D model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/rock_moss_set_01",
+    "license": "CC0 1.0 Universal",
+    "author": "Kless Gyzen"
+  },
+  {
+    "asset": "Qwantani Sunset (Pure Sky)",
+    "id": "qwantani_sunset_puresky",
+    "type": "HDRI skybox",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/qwantani_sunset_puresky",
+    "license": "CC0 1.0 Universal",
+    "author": "Greg Zaal, Jarod Guest"
+  },
+  {
+    "asset": "Kloofendal Overcast (Pure Sky)",
+    "id": "kloofendal_overcast_puresky",
+    "type": "HDRI skybox",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "license": "CC0 1.0 Universal",
+    "author": "Greg Zaal"
+  },
+  {
+    "asset": "Kloofendal 28d Misty (Pure Sky)",
+    "id": "kloofendal_28d_misty_puresky",
+    "type": "HDRI skybox",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/kloofendal_28d_misty_puresky",
+    "license": "CC0 1.0 Universal",
+    "author": "Greg Zaal, Jenelle van Heerden"
+  }
+]
