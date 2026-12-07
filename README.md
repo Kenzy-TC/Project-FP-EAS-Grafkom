@@ -10,7 +10,7 @@ punya pencahayaan lengkapnya sendiri.
 | Platform | Windows 64-bit |
 | Build | <!-- LINK_BUILD --> |
 | Video demo (3–5 menit) | <!-- LINK_VIDEO --> |
-| Repository | <!-- LINK_REPO --> |
+| Repository | https://github.com/Kenzy-TC/Project-FP-EAS-Grafkom |
 
 ## Anggota & kontribusi
 
